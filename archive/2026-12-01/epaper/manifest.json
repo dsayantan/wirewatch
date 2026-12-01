@@ -1,6 +1,6 @@
 {
  "day": "2026-12-01",
- "stamp": "01 Dec 2026, 18:04",
+ "stamp": "01 Dec 2026, 22:07",
  "papers": [
   {
    "key": "toi",
@@ -395,7 +395,7 @@
    "edition": "Jalandhar",
    "url": "https://www.ajitjalandhar.com/epaper/20261201/1",
    "img": "epaper/ajit.jpg",
-   "status": "ok",
+   "status": "ok (kept from earlier run; this run: failed: ConnectTimeout: https://static.ajitjalandhar.com/pages/20261201/1/1/1_page.jpg)",
    "page": 1
   },
   {
