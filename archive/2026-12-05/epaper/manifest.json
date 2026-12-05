@@ -1,6 +1,6 @@
 {
  "day": "2026-12-05",
- "stamp": "05 Dec 2026, 06:04",
+ "stamp": "05 Dec 2026, 10:03",
  "papers": [
   {
    "key": "toi",
@@ -427,8 +427,8 @@
    "lang": "Odia",
    "edition": "Bhubaneswar",
    "url": "https://dharitriepaper.in/",
-   "img": "",
-   "status": "today's issue not out yet",
+   "img": "epaper/dharitri.jpg",
+   "status": "ok",
    "page": 1
   },
   {
