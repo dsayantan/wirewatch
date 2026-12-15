@@ -1,6 +1,6 @@
 {
  "day": "2026-12-15",
- "stamp": "15 Dec 2026, 14:05",
+ "stamp": "15 Dec 2026, 18:05",
  "papers": [
   {
    "key": "toi",
@@ -31,8 +31,8 @@
    "lang": "English",
    "edition": "Delhi",
    "url": "https://epaper.thehindu.com/",
-   "img": "",
-   "status": "today's issue not out yet",
+   "img": "epaper/hindu.jpg",
+   "status": "ok",
    "page": 1
   },
   {
